@@ -3,3 +3,5 @@
 .hotspot-point{border-left:3px solid #619582;padding:8px 16px;margin:14px 0;background:#f2f7f3}.hotspot-point p{margin:6px 0}.hotspot-item[hidden]{display:none}
 
 .xiao-original{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;line-height:2}.xiao-original p{margin-bottom:18px}
+
+.theory-text,.policy-fulltext{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.95}.theory-text{margin:12px 0}.policy-fulltext{font-size:17px;margin:20px 0}#policy-document,#policy-section{max-width:min(100%,620px)}.filter label{max-width:100%}.policy-fulltext{max-width:80ch}
