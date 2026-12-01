@@ -5,3 +5,5 @@
 .xiao-original{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;line-height:2}.xiao-original p{margin-bottom:18px}
 
 .theory-text,.policy-fulltext{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.95}.theory-text{margin:12px 0}.policy-fulltext{font-size:17px;margin:20px 0}#policy-document,#policy-section{max-width:min(100%,620px)}.filter label{max-width:100%}.policy-fulltext{max-width:80ch}
+
+.party-item{margin-bottom:20px}.party-tabs{margin:20px 0}.party-item h3{margin-top:22px}.party-item .answer{white-space:pre-wrap;overflow-wrap:anywhere}#party-search{max-width:100%}
